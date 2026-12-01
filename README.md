@@ -1,8 +1,8 @@
 # Tiny Checkers Engine — 4 KB of Python
 
 [![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/emasives0-commits/tiny-checkers-engine-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/emasives0-commits/tiny-checkers-engine-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/emasinves0-commits/tiny-checkers-engine-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/emasinves0-commits/tiny-checkers-engine-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 A checkers engine (8x8 English draughts, OpenSpiel rules) in 2,904 bytes of
 Python 3.13 standard library — entry for the make.fun bounty
